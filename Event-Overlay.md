@@ -2,6 +2,10 @@ This function displays the on-screen overlay of the event iself, configured by d
 
 To display this overlay the user should use this URL - `localhost:3000/overlay`
 
+<img src="https://github.com/duechayapolgmit/mccls-graphics/blob/main/wiki/mccls-graphics-overlay.png" height="500" width="auto"/>
+
+> Example showcase of the event overlay being used on [MCC Live Show's MCC DD Live Commentary](https://www.youtube.com/watch?v=q2PAod9Mous) featuring [AnsiChan](https://twitch.tv/ansichan).
+
 # JSON Data
 There are three JSON files under `data` folder that contains the data necessary for the overlay.
 * `game_logos.json` - contains data related to the game logos to be displayed when a game is selected to be shown, including the "key" of the game as well as it's logo. Considerations must be made to ensure that the logo fits within the square.
