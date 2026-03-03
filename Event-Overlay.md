@@ -1,6 +1,6 @@
 This feature displays the on-screen overlay of the event iself, configured by data from the JSON files, YAML configuration file, and GET requests from web browsers and Streamdeck. (due to limitations from Streamdeck software itself)
 
-To display this overlay the user should use this URL - `localhost:3000/overlay`
+To display this overlay the user should use this URL - `localhost:3000/overlay`. To subscribe to data changes from the API, the user can use this URL - `localhost:3000/overlay/subscribe`.
 
 <img src="https://github.com/duechayapolgmit/mccls-graphics/blob/main/wiki/mccls-graphics-overlay.png" height="500" width="auto"/>
 
@@ -20,7 +20,7 @@ The overlay can be changed via sending GET requests can be sent via the applicat
   * Setting the number to 9 or above will make the "header" displays "FINAL DUEL" instead.
   * Setting the number between 1-8 will also trigger the process of selecting its respective point multiplier to be displayedd. Each game number and its respective point multiplier can be found in `data/game_multipliers.json`.
   * Invalid game numbers will display "x1.0" as the multiplier.
-* `?game` - changes the game logo to be displayed. All event logos and their respective keys can be found in `data/game_logos.json`.
+* `?game` - changes the game logo to be displayed. All game logos and their respective keys can be found in `data/game_logos.json`.
   * Invalid game key will display the default logo of MCC Live Show.
 * `?place` - changes information about the team in the place specified, e.g. `place=1` for first place. Placements must be in the range between 1 and the number specified in the configuration file (`config/overlay.yaml`) This is to be used in conjunction with one of the following queries:
   * `&placeName` - changes the name and icon of the team in specified place. All team labels and their respective keys can be found in `data/team_info.json`. Invalid team key will display nothing.
