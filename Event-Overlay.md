@@ -1,4 +1,4 @@
-This function displays the on-screen overlay of the event iself, configured by data from the JSON files, YAML configuration file, and GET requests from web browsers and Streamdeck. (due to limitations from Streamdeck software itself)
+This feature displays the on-screen overlay of the event iself, configured by data from the JSON files, YAML configuration file, and GET requests from web browsers and Streamdeck. (due to limitations from Streamdeck software itself)
 
 To display this overlay the user should use this URL - `localhost:3000/overlay`
 
