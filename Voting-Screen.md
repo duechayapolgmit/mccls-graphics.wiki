@@ -1,6 +1,6 @@
 This feature displays the on-screen voting overlay containing games that are up for voting in the event , configured by data from the JSON files, YAML configuration file, and GET requests from web browsers and Streamdeck. (due to limitations from Streamdeck software itself)
 
-To display this screen the user should use this URL - `localhost:3000/voting`. To subscribe to data changes from the API, the user can use this URL - `localhost:3000/voting/subscribe`.
+To display this screen the user should use this URL - `localhost:3000/voting`. To subscribe to data changes from the API, the user can use this URL - `localhost:3000/api/voting/subscribe`.
 
 # JSON Data
 There is one file under `data` folder that contains the data necessary for the overlay.
