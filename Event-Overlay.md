@@ -1,6 +1,6 @@
 This feature displays the on-screen overlay of the event iself, configured by data from the JSON files, YAML configuration file, and GET requests from web browsers and Streamdeck. (due to limitations from Streamdeck software itself)
 
-To display this overlay the user should use this URL - `localhost:3000/overlay`. To subscribe to data changes from the API, the user can use this URL - `localhost:3000/overlay/subscribe`.
+To display this overlay the user should use this URL - `localhost:3000/overlay`. To subscribe to data changes from the API, the user can use this URL - `localhost:3000/api/overlay/subscribe`.
 
 <img src="https://github.com/duechayapolgmit/mccls-graphics/blob/main/wiki/mccls-graphics-overlay.png" height="500" width="auto"/>
 
