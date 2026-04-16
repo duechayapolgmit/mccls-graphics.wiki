@@ -9,7 +9,7 @@ There are three files under `data` folder that contains the data necessary for t
     - `full_name` (optional): display name on the player's card (another feature)
     - `wins`: amount of wins the player has
     - `profile`: the profile picture of the player. If the player has no profile field, the default "crown" picture will be used.
-    - `avatar`: the player avatar (for the below section) 
+    - `avatar`: the player avatar
 * `team_info.json` - consisting of the information about the team. The structure is as follows:
   - `name`: name of the team
   - `colour`: background colour of the team's picture slot
