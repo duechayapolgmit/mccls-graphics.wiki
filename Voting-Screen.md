@@ -2,8 +2,12 @@ This feature displays the on-screen voting overlay containing games that are up 
 
 To display this screen the user should use this URL - `localhost:3000/voting`. To subscribe to data changes from the API, the user can use this URL - `localhost:3000/api/voting/subscribe`.
 
+<img src="https://github.com/duechayapolgmit/mccls-graphics/blob/main/wiki/mccls-graphics-voting.png" height="500" width="auto"/>
+
+> Example showcase of the voting screen being used on [MCC Live Show's MCC SB Live Commentary](https://www.youtube.com/live/Rgj7IqGWhyg) featuring [Seapeekay](https://twitch.tv/Seapeekay). The graphics used are at the left-hand side of the screen.
+
 # JSON Data
-There is one file under `data` folder that contains the data necessary for the overlay.
+There is one file under `data` folder that contains the data necessary for the voting screen.
 * `game_logos.json` - contains data related to the game logos to be displayed when a game is selected to be shown, including the "key" of the game as well as it's logo. Considerations must be made to ensure that the logo fits within the square.
 
 # API Endpoints
