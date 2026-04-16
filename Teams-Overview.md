@@ -2,6 +2,10 @@ This feature displays the teams overview screen, consisting of all teams and pla
 
 To display this screen the user should use this URL - `localhost:3000/teams`.
 
+<img src="https://github.com/duechayapolgmit/mccls-graphics/blob/main/wiki/mccls-graphics-teams.png" height="500" width="auto"/>
+
+> Example showcase of the teams overview screen for MCC: Hermit Takeover
+
 # JSON Data
 There are three files under `data` folder that contains the data necessary for the teams overview page.
 * `player_info.json` - consisting of information about the player. The structure is as follows:
