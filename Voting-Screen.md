@@ -1,4 +1,4 @@
-This feature displays the on-screen voting overlay containing games that are up for voting in the event , configured by data from the JSON files, YAML configuration file, and GET requests from web browsers and Streamdeck. (due to limitations from Streamdeck software itself)
+This feature displays the on-screen voting overlay containing games that are up for voting in the event, configured by data from the JSON files, JSON configuration file, and GET requests from web browsers and Streamdeck. (due to limitations from Streamdeck software itself)
 
 To display this screen the user should use this URL - `localhost:3000/voting`. To subscribe to data changes from the API, the user can use this URL - `localhost:3000/api/voting/subscribe`.
 
@@ -17,5 +17,5 @@ The voting screen can be changed via sending GET requests can be sent via the ap
 * `?reset` - when value is `true`, reset all the values of each component of the voting screen to its defaults. The default values can be found in `state/defaults/voting.json`
 
 # Configurations
-These configurations can be found in the config file (`config/general.json`) under `voting`:
+These configurations can be found in the JSON file (`config/general.json`) under `voting`:
 * `slots`- the number of game slots to be displayed
