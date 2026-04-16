@@ -17,5 +17,5 @@ The voting screen can be changed via sending GET requests can be sent via the ap
 * `?reset` - when value is `true`, reset all the values of each component of the voting screen to its defaults. The default values can be found in `state/defaults/voting.json`
 
 # Configurations
-These configurations can be found in the YAML file (`config/general.yaml`) under `voting`:
+These configurations can be found in the config file (`config/general.json`) under `voting`:
 * `slots`- the number of game slots to be displayed
