@@ -2,6 +2,8 @@ This feature displays the teams overview screen, consisting of all teams and pla
 
 To display this screen the user should use this URL - `localhost:3000/teams`.
 
+Users can also screenshot the screen by pressing the `s` key.
+
 <img src="https://github.com/duechayapolgmit/mccls-graphics/blob/main/wiki/mccls-graphics-teams.png" height="500" width="auto"/>
 
 > Example showcase of the teams overview screen for MCC: Hermit Takeover
