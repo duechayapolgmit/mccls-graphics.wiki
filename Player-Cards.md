@@ -2,6 +2,8 @@ This feature displays the a player's card, containing information of their name,
 
 To display this screen the user should use this URL - `localhost:3000/player/card/[name]`, where `[name]` is the name of the player.
 
+Users can also screenshot the card by pressing the `s` key.
+
 # JSON Data
 There are three files under `data` folder that contains the data necessary for the teams overview page.
 * `player_info.json` - consisting of information about the player. The structure is as follows:
