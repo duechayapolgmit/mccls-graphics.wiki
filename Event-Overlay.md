@@ -31,10 +31,4 @@ The overlay can be changed via sending GET requests can be sent via the applicat
 * `?reset` - when value is `true`, reset all the values of each component of the overlay to its default. The default values can be found in `state/defaults/overlay.json`
 
 # Configurations
-These configurations can be found in the JSON file (`config/general.json`) under `overlay`:
-* `toggle` - display toggles of each element on the overlay
-  * `multiplier` - toggle display the text that is beside the game text and number
-  * `game_logo` - toggle display the logos of the game
-* `header_text` - the text to be displayed alongside the game number
-* `placements` - the amount of placements to be shown
-* `score_limit` - the score boundary that would trigger the "yellow text" for scores, signifying that the team wins
+Configurations for this feature can be found in the JSON file (`config/general.json`) under `overlay`. All details are indicated in the [General Configurations](https://github.com/duechayapolgmit/mccls-graphics/wiki/General_Configurations) page.
