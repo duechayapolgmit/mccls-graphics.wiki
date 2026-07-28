@@ -1,5 +1,5 @@
 # Welcome to the Wiki!
-> Last updated: 0.3.0
+> Last updated: 0.5.0 (WIP)
 
 This wiki will detail any configurations and endpoints that are related to each functionality of the application. This is to be updated at the end of each version.
 
