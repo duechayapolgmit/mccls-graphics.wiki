@@ -21,5 +21,4 @@ The voting screen can be changed via sending GET requests can be sent via the ap
 * `?reset` - when value is `true`, reset all the values of each component of the voting screen to its defaults. The default values can be found in `state/defaults/voting.json`
 
 # Configurations
-These configurations can be found in the JSON file (`config/general.json`) under `voting`:
-* `slots`- the number of game slots to be displayed
+Configurations for this feature can be found in the JSON file (`config/general.json`) under `voting`. All details are indicated in the [General Configurations](https://github.com/duechayapolgmit/mccls-graphics/wiki/General_Configurations) page.
