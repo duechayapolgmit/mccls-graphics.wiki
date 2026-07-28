@@ -28,6 +28,4 @@ There are three files under `data` folder that contains the data necessary for t
   - `sub_players`: array of players who subbed into the event. Displays the lime background in the name.
 
 # Configurations
-These configurations can be found in the config file (`config/general.json`) under `teams`:
-* `background`- sets the background of the teams overview screen. The background image must be accessible under the `/public` folder, e.g. if the image under the folder is "S4-BG.png" then the value of the field should be "/S4-BG.png" It is necessary to have a forward slash in front.
-    - Otherwise, the background can be set to "none" to make the background transparent.
+Configurations for this feature can be found in the JSON file (`config/general.json`) under `teams`. All details are indicated in the [General Configurations](https://github.com/duechayapolgmit/mccls-graphics/wiki/General_Configurations) page.
